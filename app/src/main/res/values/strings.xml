@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Anosha Naseri - Photo Gallery</string>
+    <string name="splash_title">My Photo Gallery</string>
+    <string name="student_name">Anosha Naseri</string>
+    <string name="gallery_title">My Favorite Moments</string>
+    <string name="gallery_subtitle">Tap any photo to explore</string>
+    <string name="photo_beach">Beach</string>
+    <string name="photo_cat">Cats</string>
+    <string name="photo_aquarium">Aquarium</string>
+    <string name="photo_flowers">Flowers</string>
+    <string name="photo_nature">Nature</string>
+    <string name="photo_travel">Travel</string>
+    <string name="back_gallery">Back to Gallery</string>
+</resources>

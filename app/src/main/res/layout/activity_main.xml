@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#EDE4FA"
+    android:padding="24dp">
+
+    <ImageView
+        android:id="@+id/imgSplash"
+        android:layout_width="280dp"
+        android:layout_height="230dp"
+        android:src="@drawable/photo_beach"
+        android:scaleType="centerCrop"
+        android:contentDescription="@string/photo_beach" />
+
+    <TextView
+        android:id="@+id/txtSplashTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/splash_title"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        android:textColor="#382554"
+        android:gravity="center"
+        android:layout_marginTop="30dp" />
+
+    <TextView
+        android:id="@+id/txtStudentName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/student_name"
+        android:textSize="26sp"
+        android:textColor="#6750A4"
+        android:gravity="center"
+        android:layout_marginTop="16dp" />
+
+    <ProgressBar
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginTop="30dp"
+        android:indeterminateTint="#6750A4" />
+
+</LinearLayout>
